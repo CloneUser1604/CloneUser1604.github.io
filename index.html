@@ -32,9 +32,9 @@
     </a>
     <ul>
       <li><a class="nav-link" href="#projects">Dự án</a></li>
-      <li><a class="nav-link" href="#hfws">H-FWS</a></li>
-      <li><a class="nav-link" href="#experience">Kinh nghiệm</a></li>
+            <li><a class="nav-link" href="#experience">Kinh nghiệm</a></li>
       <li><a class="nav-link" href="#skills">Kỹ năng</a></li>
+      <li><a class="nav-link" href="#contact">Liên hệ</a></li>
     </ul>
     <div class="nav-tools">
       <button class="icon-btn" id="theme-toggle" type="button" aria-label="Đổi giao diện Sáng / Tối" title="Đổi giao diện Sáng / Tối">
@@ -128,7 +128,7 @@
       </div>
 
       <div class="video" id="video">
-        <img class="poster" src="assets/hfws-cover.webp" alt="Ảnh bìa video demo H-FWS">
+        <img class="poster" src="assets/hfws-poster.webp" alt="Ảnh bìa video demo H-FWS">
         <button class="play" aria-label="Phát video demo"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
       </div>
 
@@ -166,8 +166,28 @@
         </div>
       </div>
 
+      <!-- Gallery -->
+      <div class="gallery-wrap">
+        <div class="gallery-hint">
+          <span>Ảnh chụp ứng dụng H-FWS (8 màn hình)</span>
+          <span>Bấm vào ảnh để phóng to</span>
+        </div>
+        <div class="gallery" id="hfws-gallery" aria-label="Ảnh màn hình H-FWS">
+          <figure><img src="assets/hfws-map.webp" alt="Thẻ khu vực và cảnh báo ngập" loading="lazy"><figcaption>Thẻ khu vực &amp; cảnh báo</figcaption></figure>
+          <figure><img src="assets/hfws-route.webp" alt="Tìm đường tránh ngập" loading="lazy"><figcaption>Tìm đường tránh ngập</figcaption></figure>
+          <figure><img src="assets/hfws-nav.webp" alt="Dẫn đường từng chặng" loading="lazy"><figcaption>Dẫn đường từng chặng</figcaption></figure>
+          <figure><img src="assets/hfws-brief.webp" alt="Bản tin thời tiết" loading="lazy"><figcaption>Bản tin thời tiết</figcaption></figure>
+          <figure><img src="assets/hfws-news.webp" alt="Tin giao thông lọc AI" loading="lazy"><figcaption>Tin giao thông</figcaption></figure>
+          <figure><img src="assets/hfws-report.webp" alt="Báo cáo điểm ngập" loading="lazy"><figcaption>Báo cáo điểm ngập</figcaption></figure>
+          <figure><img src="assets/hfws-community.webp" alt="Cộng đồng xác thực" loading="lazy"><figcaption>Cộng đồng</figcaption></figure>
+          <figure><img src="assets/hfws-planner.webp" alt="Gợi ý giờ xuất phát" loading="lazy"><figcaption>Gợi ý giờ xuất phát</figcaption></figure>
+        </div>
+      </div>
+
       <!-- Interactive AI Pipeline Simulator -->
-      <div class="sim-box" id="ai-sim">
+      <details class="sim-details" id="ai-sim">
+        <summary>Xem cách bộ lọc tin hoạt động <span>(minh họa)</span></summary>
+        <div class="sim-box">
         <div class="sim-header">
           <div class="sim-title">
             <span class="badge">MINH HỌA</span>
@@ -220,24 +240,7 @@
           <span class="log-line log-dim">// Chọn một bài mẫu rồi bấm "Chạy minh họa". Đây là kịch bản dựng sẵn để giải thích luồng xử lý, không kết nối hệ thống thật.</span>
         </div>
       </div>
-
-      <!-- Gallery -->
-      <div class="gallery-wrap">
-        <div class="gallery-hint">
-          <span>Ảnh chụp thực tế ứng dụng H-FWS (8 màn hình)</span>
-          <span class="mono">Click ảnh để phóng to ↗</span>
-        </div>
-        <div class="gallery" id="hfws-gallery" aria-label="Ảnh màn hình H-FWS">
-          <figure><img src="assets/hfws-map.webp" alt="Thẻ khu vực và cảnh báo ngập" loading="lazy"><figcaption>Thẻ khu vực &amp; cảnh báo</figcaption></figure>
-          <figure><img src="assets/hfws-route.webp" alt="Tìm đường tránh ngập" loading="lazy"><figcaption>Tìm đường tránh ngập</figcaption></figure>
-          <figure><img src="assets/hfws-nav.webp" alt="Dẫn đường từng chặng" loading="lazy"><figcaption>Dẫn đường từng chặng</figcaption></figure>
-          <figure><img src="assets/hfws-brief.webp" alt="Bản tin thời tiết" loading="lazy"><figcaption>Bản tin thời tiết</figcaption></figure>
-          <figure><img src="assets/hfws-news.webp" alt="Tin giao thông lọc AI" loading="lazy"><figcaption>Tin giao thông</figcaption></figure>
-          <figure><img src="assets/hfws-report.webp" alt="Báo cáo điểm ngập" loading="lazy"><figcaption>Báo cáo điểm ngập</figcaption></figure>
-          <figure><img src="assets/hfws-community.webp" alt="Cộng đồng xác thực" loading="lazy"><figcaption>Cộng đồng</figcaption></figure>
-          <figure><img src="assets/hfws-planner.webp" alt="Gợi ý giờ xuất phát" loading="lazy"><figcaption>Gợi ý giờ xuất phát</figcaption></figure>
-        </div>
-      </div>
+      </details>
 
       <div class="links">
         <a class="btn primary sm" href="https://youtu.be/I2pPmcs_Was" target="_blank" rel="noopener">Xem video demo đầy đủ</a>
@@ -248,31 +251,9 @@
     <!-- Other Projects Grid -->
     <div class="grid">
       <article class="spotlight-card project">
-        <div class="thumb-box">
-          <svg viewBox="0 0 400 200" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-            <defs>
-              <linearGradient id="ev-bg" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0%" stop-color="#0f172a"/>
-                <stop offset="100%" stop-color="#1e3a8a"/>
-              </linearGradient>
-            </defs>
-            <rect width="400" height="200" fill="url(#ev-bg)"/>
-            <rect x="20" y="20" width="360" height="160" rx="12" fill="rgba(15,23,42,0.85)" stroke="rgba(56,189,248,0.35)"/>
-            <circle cx="38" cy="36" r="4" fill="#fb7185"/><circle cx="52" cy="36" r="4" fill="#f5c842"/><circle cx="66" cy="36" r="4" fill="#34d399"/>
-            <text x="84" y="40" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="10">EventHub · Admin &amp; QR Check-in</text>
-            <rect x="36" y="56" width="96" height="46" rx="8" fill="rgba(56,189,248,0.14)" stroke="rgba(56,189,248,0.3)"/>
-            <text x="46" y="75" fill="#38bdf8" font-family="JetBrains Mono, monospace" font-size="15" font-weight="700">128</text>
-            <text x="46" y="92" fill="#94a3b8" font-family="sans-serif" font-size="9">Top Commits</text>
-            <rect x="144" y="56" width="100" height="46" rx="8" fill="rgba(52,211,153,0.14)" stroke="rgba(52,211,153,0.3)"/>
-            <text x="154" y="75" fill="#34d399" font-family="JetBrains Mono, monospace" font-size="15" font-weight="700">5 Roles</text>
-            <text x="154" y="92" fill="#94a3b8" font-family="sans-serif" font-size="9">RBAC System</text>
-            <rect x="256" y="56" width="108" height="46" rx="8" fill="rgba(167,139,250,0.14)" stroke="rgba(167,139,250,0.3)"/>
-            <text x="266" y="75" fill="#a78bfa" font-family="JetBrains Mono, monospace" font-size="14" font-weight="700">QR / OTP</text>
-            <text x="266" y="92" fill="#94a3b8" font-family="sans-serif" font-size="9">Live Check-in</text>
-            <polyline points="38,162 85,142 135,150 185,122 245,132 300,114 360,120" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round"/>
-            <circle cx="300" cy="114" r="4" fill="#38bdf8"/>
-          </svg>
-          <span class="thumb-badge mono">Full-stack · 128 commits</span>
+        <div class="thumb-box thumb-cover cover-blue">
+          <strong>EventHub</strong>
+          <span>React · Express · SQL Server</span>
         </div>
         <div class="body">
           <h3>EventHub – Quản lý sự kiện đại học</h3>
@@ -281,7 +262,7 @@
           <ul class="list">
             <li>Người đóng góp nhiều nhất nhóm (<strong>128 commit</strong>).</li>
             <li>Dashboard thống kê Admin, quản lý địa điểm &amp; chống trùng lịch diễn giả.</li>
-            <li>Màn hình check-in real-time cho Staff.</li>
+            <li>Màn hình check-in theo thời gian thực cho staff.</li>
           </ul>
           <div class="chips"><span class="chip">React</span><span class="chip">Ant Design</span><span class="chip">Express</span><span class="chip">SQL Server</span></div>
           <div class="links"><a class="btn sm" href="https://github.com/CloneUser1604/EventHub-EventManagementSystem" target="_blank" rel="noopener">Xem GitHub ↗</a></div>
@@ -291,7 +272,7 @@
       <article class="spotlight-card project">
         <div class="thumb-box">
           <img src="assets/escape-preview.webp" alt="Ảnh phòng chơi Escape Room VR" loading="lazy">
-          <span class="thumb-badge mono">360° VR · OJT Viettech</span>
+          <span class="thumb-badge mono">Thực tập · Viettech</span>
         </div>
         <div class="body">
           <h3>Escape Room VR (360° Web)</h3>
@@ -308,27 +289,9 @@
       </article>
 
       <article class="spotlight-card project">
-        <div class="thumb-box">
-          <svg viewBox="0 0 400 200" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-            <defs>
-              <linearGradient id="pf-bg" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0%" stop-color="#1c1917"/>
-                <stop offset="100%" stop-color="#7c2d12"/>
-              </linearGradient>
-            </defs>
-            <rect width="400" height="200" fill="url(#pf-bg)"/>
-            <rect x="24" y="24" width="150" height="152" rx="14" fill="rgba(255,255,255,0.06)" stroke="rgba(251,146,60,0.4)"/>
-            <rect x="74" y="48" width="50" height="16" rx="4" fill="#fb923c" opacity="0.85"/>
-            <rect x="58" y="68" width="82" height="84" rx="12" fill="rgba(251,146,60,0.22)" stroke="#fb923c"/>
-            <text x="75" y="114" fill="#fed7aa" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">EAU DE</text>
-            <rect x="192" y="34" width="180" height="18" rx="6" fill="rgba(255,255,255,0.14)"/>
-            <rect x="192" y="64" width="120" height="12" rx="5" fill="rgba(251,146,60,0.45)"/>
-            <rect x="192" y="92" width="180" height="36" rx="8" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.14)"/>
-            <text x="206" y="114" fill="#fdba74" font-family="JetBrains Mono, monospace" font-size="11">PayOS Checkout · Ready</text>
-            <rect x="192" y="142" width="110" height="30" rx="8" fill="#ea580c"/>
-            <text x="214" y="161" fill="#fff" font-family="sans-serif" font-size="11" font-weight="700">Mua ngay →</text>
-          </svg>
-          <span class="thumb-badge mono">E-commerce · PayOS</span>
+        <div class="thumb-box thumb-cover cover-orange">
+          <strong>Perfume Shop</strong>
+          <span>React · Bootstrap · PayOS</span>
         </div>
         <div class="body">
           <h3>Perfume Shop – Web bán nước hoa</h3>
@@ -349,27 +312,12 @@
   <div class="wrap">
     <div class="section-eyebrow">// 02. KINH NGHIỆM</div>
     <h2>Kinh nghiệm &amp; học vấn</h2>
-    <p class="sub">Theo thứ tự gần nhất trước.</p>
+    <p class="sub">Các dự án ở trên là phần việc chính; đây là quá trình thực tập và học tập.</p>
     <div class="timeline">
-      <div class="tl">
-        <div class="when">09/2026 – 12/2026</div>
-        <h3>Đồ án tốt nghiệp H-FWS (Capstone SEP490)</h3>
-        <p>Phụ trách bản đồ ngập, tìm đường an toàn, dẫn đường và toàn bộ mảng tin giao thông có AI lọc và tóm tắt (NestJS, PostGIS, Gemini, React Native).</p>
-      </div>
-      <div class="tl">
-        <div class="when">05/2026 – 08/2026</div>
-        <h3>EventHub – Quản lý sự kiện</h3>
-        <p>Đóng góp 128 commit (nhiều nhất nhóm 5 người), làm cả frontend (React, Ant Design) lẫn backend (Express, SQL Server).</p>
-      </div>
       <div class="tl">
         <div class="when">05/2025 – 08/2025</div>
         <h3>Thực tập sinh tại Viettech (VN3D)</h3>
         <p>Chương trình On-the-Job Training của Đại học FPT. Xây dựng game Escape Room 360° tương tác bằng Node.js, MongoDB và Pano2VR.</p>
-      </div>
-      <div class="tl">
-        <div class="when">Spring 2025</div>
-        <h3>Perfume Shop</h3>
-        <p>Dự án môn học, làm giao diện web React cho trang thương mại điện tử.</p>
       </div>
       <div class="tl">
         <div class="when">2022 – 2026</div>
@@ -439,10 +387,15 @@
       <p>Tôi đang tìm vị trí Fresher / Junior Developer (Node.js / React) tại Hà Nội. Anh/chị có thể gửi email, tôi sẵn sàng demo trực tiếp đồ án H-FWS.</p>
       <div class="actions">
         <a class="btn primary" href="mailto:ngchienabc123@gmail.com">Gửi email</a>
-        <button class="btn" id="copy-email-btn" type="button">Sao chép: ngchienabc123@gmail.com</button>
         <a class="btn" href="assets/CV_NguyenTrungChien.pdf" target="_blank" rel="noopener">Tải CV (PDF)</a>
-        <a class="btn" href="https://github.com/CloneUser1604" target="_blank" rel="noopener">GitHub</a>
-        <a class="btn" href="https://gitlab.com/chiennthe187054" target="_blank" rel="noopener">GitLab</a>
+      </div>
+      <div class="contact-links">
+        <span>ngchienabc123@gmail.com</span>
+        <button id="copy-email-btn" type="button">Sao chép</button>
+        <span aria-hidden="true">·</span>
+        <a href="https://github.com/CloneUser1604" target="_blank" rel="noopener">GitHub</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://gitlab.com/chiennthe187054" target="_blank" rel="noopener">GitLab</a>
       </div>
     </div>
   </div>
